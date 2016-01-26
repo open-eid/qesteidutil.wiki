@@ -1,1 +1,1 @@
-- ID-card utility windows version 3.12 initial start during setup is performed under SYSTEM user. Starting program after setup results normal mode eg under windows logon user
+- In case of Windows environment and v3.12 of the ID-card utility, the initial execution of the program during setup is performed under SYSTEM user. Executing the program after initial setup results in regular mode e.g. under the user that is logged in to Windows.
