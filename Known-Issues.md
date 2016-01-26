@@ -1,0 +1,1 @@
+- ID-card utility windows version 3.12 initial start during setup is performed under SYSTEM user. Starting program after setup results normal mode eg under windows logon user
