@@ -1,1 +1,2 @@
 - In case of Windows environment and v3.12 of the ID-card utility, the initial execution of the program during setup is performed under SYSTEM user. Executing the program after initial setup results in regular mode e.g. under the user that is logged in to Windows.
+- Multiple card selection does not work.
