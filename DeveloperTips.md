@@ -1,5 +1,14 @@
 ## Logging
-See https://github.com/open-eid/smartcardpp/wiki
+Export PCSC_DEBUG=1 environment variable to see SCard* calls and results.
+Export APDU_DEBUG=1 environment variable to see sent and received APDU-s.
+Default standard out is logged or to file when its found.
+- Windows: %TEMP%\qesteidutil.log
+- OSX: $TMPDIR/ee.ria.qesteidutil/qesteidutil.log (Sandbox)
+- OSX: $TMPDIR/qesteidutil.log (Non sandbox)
+- Linux: $TEMP/qesteidutil.log (Non sandbox)
+
+## Disable PinPad support
+Export SMARTCARDPP_NOPINPAD=1 environment variable.
 
 ## Configuration parameters
 Detailed description of fallback paths and rules
@@ -11,6 +20,9 @@ Detailed description of fallback paths and rules
 - LastCheck - Version check
 - LastCheckWarning - Version check
 - showRegCert - Windows: Asks confirmation to add certificates to MS Cert Store on startup
+- PROXY-HOST - Proxy hostname and port used for Certificate update process "localhost:3128"
+- PROXY-USER - Proxy username used for Certificate update process
+- PROXY-PASS - Proxy password used for Certificate update process
 
 ### Windows
 - [HKEY_CURRENT_USER\Software\Estonian ID Card\qesteidutil]
