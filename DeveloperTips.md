@@ -5,7 +5,7 @@ Default standard out is logged or to file when its found.
 - Windows: %TEMP%\qesteidutil.log
 - OSX: $TMPDIR/ee.ria.qesteidutil/qesteidutil.log (Sandbox)
 - OSX: $TMPDIR/qesteidutil.log (Non sandbox)
-- Linux: $TEMP/qesteidutil.log (Non sandbox)
+- Linux: $TEMP/qesteidutil.log
 
 ## Disable PinPad support
 Export SMARTCARDPP_NOPINPAD=1 environment variable.
