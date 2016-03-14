@@ -1,6 +1,6 @@
 ## Logging
-Export PCSC_DEBUG=1 environment variable to see SCard* calls and results.
-Export APDU_DEBUG=1 environment variable to see sent and received APDU-s.
+Export PCSC_DEBUG=1 environment variable to see SCard* calls and results.  
+Export APDU_DEBUG=1 environment variable to see sent and received APDU-s.  
 Default standard out is logged or to file when its found.
 - Windows: %TEMP%\qesteidutil.log
 - OSX: $TMPDIR/ee.ria.qesteidutil/qesteidutil.log (Sandbox)
