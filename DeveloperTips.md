@@ -23,6 +23,7 @@ Detailed description of fallback paths and rules
 - PROXY-HOST - Proxy hostname and port used for Certificate update process "localhost:3128"
 - PROXY-USER - Proxy username used for Certificate update process
 - PROXY-PASS - Proxy password used for Certificate update process
+- disableSave - Disables save file dialogs
 
 ### Windows
 - [HKEY_CURRENT_USER\Software\Estonian ID Card\qesteidutil]
@@ -35,5 +36,5 @@ Detailed description of fallback paths and rules
 - ~/Library/Preferences/ee.ria.qesteidutil.plist
 
 ### Linux
-- ~/.config/Estonian\ ID\ Card/qesteidutil.conf 
-- ~/.config/Estonian\ ID\ Card.conf
+- ~/.config/Estonian ID Card/qesteidutil.conf 
+- ~/.config/Estonian ID Card.conf
