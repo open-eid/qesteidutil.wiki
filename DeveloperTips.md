@@ -10,6 +10,21 @@ Default standard out is logged or to file when its found.
 ## Disable PinPad support
 Export SMARTCARDPP_NOPINPAD=1 environment variable.
 
+## Building
+### Building in sandboxed environment.
+Comment out lines  
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L22-L27  
+Replace line  
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L28  
+`list( APPEND RC_FILES ${CMAKE_CURRENT_BINARY_DIR}/config.qrc )`  
+with   
+`list( APPEND RC_FILES config.qrc )`
+
+Download latest Config files to qdigidoc/common
+- https://id.eesti.ee/config.json
+- https://id.eesti.ee/config.rsa
+- https://id.eesti.ee/config.pub
+
 ## Configuration parameters
 Detailed description of fallback paths and rules
 - http://doc.qt.io/qt-5/qsettings.html#platform-specific-notes
