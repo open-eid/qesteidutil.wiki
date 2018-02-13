@@ -13,12 +13,12 @@ Export SMARTCARDPP_NOPINPAD=1 environment variable.
 ## Building
 ### Building in sandboxed environment.
 Comment out lines  
-https://github.com/open-eid/qdigidoc/blob/master/client/CMakeLists.txt#L3-L10  
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L19-L24  
 Replace line  
-https://github.com/open-eid/qdigidoc/blob/master/client/CMakeLists.txt#L17   
-`qt5_add_resources( SOURCES images/images.qrc ${CMAKE_CURRENT_BINARY_DIR}/tr.qrc ${CMAKE_CURRENT_BINARY_DIR}/TSL.qrc )`  
+https://github.com/open-eid/qt-common/blob/master/CMakeLists.txt#L25 
+`qt5_add_resources( SOURCES ${CMAKE_CURRENT_BINARY_DIR}/config.qrc )`  
 with   
-`qt5_add_resources( SOURCES images/images.qrc ${CMAKE_CURRENT_BINARY_DIR}/tr.qrc TSL.qrc )`
+`qt5_add_resources( SOURCES config.qrc )`
 
 Download latest Config files to qdigidoc/common
 - https://id.eesti.ee/config.json
